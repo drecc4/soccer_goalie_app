@@ -1,0 +1,201 @@
+id,first_name,last_name,city,state,zip,lat,lon,travel_miles,years_exp,skill_level,highest_play,height_in,weight_lb,age,dominant_foot,availability,night_games,weekend_games,rating,games_played
+1,Javier,Castillo,Austin,TX,78704,30.299384426905036,-97.6668485071796,10,2,Intermediate,Club,71,163,18,Left,Weeknights,Yes,Yes,4.9,13
+2,Diego,Lopez,San Marcos,TX,78666,29.96196064077537,-97.90162826354235,39,7,Intermediate,Minor League,68,190,25,Left,Evenings,No,No,3.9,25
+3,Victor,Martinez,San Antonio,TX,78258,29.40052628070325,-98.4668719978207,10,6,Beginner,College,72,164,23,Left,Weeknights,No,No,5.0,27
+4,Isaac,Patel,Houston,TX,77007,29.772098113578302,-95.46466401223289,28,2,Intermediate,Minor League,69,179,19,Right,Weeknights,Yes,Yes,3.9,10
+5,Sean,Kim,Houston,TX,77007,29.70935844398328,-95.35328763337023,15,5,Intermediate,High School,74,172,20,Left,Weekends,Yes,No,4.1,58
+6,Ryan,Collins,Austin,TX,78704,30.340282438446078,-97.75428881502432,40,22,Intermediate,Minor League,71,165,37,Right,Weekends,Yes,Yes,4.2,59
+7,Diego,Salazar,San Antonio,TX,78258,29.396780863773742,-98.4884538705145,18,11,Intermediate,College,69,168,28,Left,Flexible,No,Yes,4.4,72
+8,Pablo,Morris,Houston,TX,77007,29.72996806550406,-95.38358468748966,32,7,Advanced,Pro,76,189,22,Left,Weekends,Yes,Yes,3.9,33
+9,Javier,Turner,Laredo,TX,78041,27.529325138763106,-99.5328855464478,9,6,Advanced,High School,70,195,20,Left,Flexible,No,No,4.3,20
+10,Sean,Salazar,San Antonio,TX,78258,29.46512724560516,-98.55504218249855,12,25,Beginner,Pro,76,203,39,Left,Flexible,Yes,No,4.9,34
+11,Michael,Lopez,San Antonio,TX,78258,29.35759069755508,-98.48415693820654,37,8,Intermediate,Club,76,161,26,Right,Evenings,No,Yes,4.4,80
+12,Michael,Ortega,San Antonio,TX,78258,29.46092332899977,-98.4854315859405,8,21,Elite,Semi-Pro,68,162,37,Right,Weeknights,Yes,No,4.7,46
+13,Andre,Hernandez,Austin,TX,78704,30.261217585880587,-97.75805518477947,32,20,Beginner,Club,75,190,35,Right,Evenings,No,No,4.0,21
+14,Tyler,Salazar,Round Rock,TX,78664,30.484968061452008,-97.62514388868905,6,14,Intermediate,Semi-Pro,69,170,32,Right,Evenings,Yes,Yes,4.1,28
+15,Luis,Collins,San Antonio,TX,78258,29.44020419846974,-98.51325411402081,36,11,Intermediate,High School,73,159,25,Right,Evenings,No,Yes,4.4,65
+16,Jordan,Turner,Laredo,TX,78041,27.4961538999847,-99.44941618555796,31,16,Beginner,High School,69,197,31,Left,Weeknights,Yes,Yes,5.0,55
+17,Mateo,Foster,Dallas,TX,75204,32.8275499761248,-96.75043599404418,32,14,Beginner,Club,71,167,28,Right,Weekends,No,Yes,4.8,68
+18,Daniel,Nguyen,Austin,TX,78704,30.22503912383887,-97.75846061879255,20,14,Advanced,High School,68,196,32,Right,Flexible,No,No,3.8,69
+19,Andre,Garcia,San Marcos,TX,78666,29.859041288107736,-97.94928294883319,23,16,Elite,Club,74,155,30,Left,Flexible,Yes,Yes,4.5,49
+20,Marcus,Hill,Houston,TX,77007,29.800626291119713,-95.30118799857146,35,10,Intermediate,Minor League,76,158,24,Right,Weeknights,Yes,Yes,4.1,40
+21,Owen,Ortega,Austin,TX,78704,30.28508180125238,-97.77525598773025,7,23,Elite,Pro,71,180,37,Right,Flexible,No,No,4.3,15
+22,Javier,Lopez,San Marcos,TX,78666,29.881208698044503,-97.8617678172093,24,23,Advanced,Club,72,180,39,Left,Weekends,Yes,Yes,4.4,16
+23,Noah,Collins,Laredo,TX,78041,27.53435235341191,-99.4949503675233,13,19,Intermediate,High School,69,189,37,Left,Weeknights,Yes,No,4.3,27
+24,Noah,Reyes,Houston,TX,77007,29.749016405608128,-95.35114437142441,40,6,Intermediate,Minor League,72,194,23,Left,Weeknights,Yes,No,4.4,83
+25,Ethan,Salazar,Austin,TX,78704,30.22657531985534,-97.76808785217922,18,3,Intermediate,Club,72,173,21,Left,Flexible,No,Yes,4.7,77
+26,Caleb,Lopez,Austin,TX,78704,30.312770105885104,-97.72656244451701,21,21,Elite,College,68,155,38,Right,Flexible,No,Yes,4.8,42
+27,Owen,Castillo,Austin,TX,78704,30.2718538774674,-97.69456775047335,14,5,Advanced,Minor League,68,208,20,Left,Evenings,Yes,No,3.9,47
+28,Jordan,Castillo,Round Rock,TX,78664,30.47289734530613,-97.69438310732988,31,3,Advanced,Club,71,197,19,Right,Evenings,Yes,Yes,4.9,13
+29,Javier,Ortega,Dallas,TX,75204,32.790806013853235,-96.783947236391,22,3,Intermediate,Pro,73,205,18,Right,Weeknights,No,Yes,4.3,52
+30,Luis,Reyes,Laredo,TX,78041,27.45923146289748,-99.50103226613827,17,10,Beginner,Semi-Pro,73,174,25,Left,Weekends,No,Yes,4.4,29
+31,Jose,Collins,Houston,TX,77007,29.7519357144167,-95.34879745715928,16,11,Beginner,Semi-Pro,76,176,29,Left,Weeknights,Yes,No,4.1,3
+32,Owen,Wright,Round Rock,TX,78664,30.52087751953614,-97.6817222957883,21,11,Intermediate,Minor League,76,162,28,Right,Flexible,Yes,Yes,4.6,49
+33,Javier,Martinez,Round Rock,TX,78664,30.412061439235046,-97.67932569377245,24,17,Elite,Pro,73,194,31,Left,Flexible,No,No,4.0,40
+34,Javier,Cole,Houston,TX,77007,29.76301151049705,-95.24583789437574,24,20,Intermediate,Club,74,197,35,Left,Weeknights,No,No,3.7,48
+35,Mateo,Vasquez,San Marcos,TX,78666,29.873381951760944,-97.92492263288332,18,13,Beginner,Minor League,73,184,31,Left,Evenings,Yes,No,4.1,56
+36,Caleb,Reyes,Round Rock,TX,78664,30.56514114072575,-97.64040334836565,7,5,Beginner,Pro,72,169,20,Right,Flexible,Yes,No,4.3,25
+37,Luis,Foster,Dallas,TX,75204,32.846139715546805,-96.86709255313961,5,20,Intermediate,Club,74,186,38,Right,Flexible,Yes,Yes,4.6,51
+38,Mateo,Vasquez,Laredo,TX,78041,27.480473183743467,-99.50831488648014,38,1,Advanced,Club,69,184,19,Left,Flexible,No,No,4.4,17
+39,Andre,Hernandez,New Braunfels,TX,78130,29.625466828446694,-98.1205718512597,36,16,Beginner,College,71,208,33,Right,Weekends,No,Yes,4.5,81
+40,Caleb,Foster,Houston,TX,77007,29.71402878828831,-95.29150327974912,19,9,Advanced,College,73,189,25,Left,Evenings,Yes,Yes,3.9,10
+41,Ethan,Turner,Dallas,TX,75204,32.73683733538319,-96.81310307581028,29,15,Elite,Minor League,75,181,31,Right,Flexible,No,Yes,3.9,7
+42,Alex,Ortega,Round Rock,TX,78664,30.54867586086848,-97.7395432158217,36,10,Elite,Semi-Pro,76,202,27,Right,Weekends,No,No,4.8,69
+43,Mateo,Foster,San Antonio,TX,78258,29.343625838271937,-98.48476830707338,39,14,Advanced,Pro,74,201,30,Right,Flexible,Yes,Yes,4.4,21
+44,Victor,Wright,Dallas,TX,75204,32.78899413971242,-96.75790885641113,34,5,Beginner,Club,68,171,22,Left,Weekends,No,No,4.9,48
+45,Marcus,Kim,Dallas,TX,75204,32.802097078280845,-96.78215076633833,19,12,Intermediate,Semi-Pro,68,202,26,Right,Weeknights,Yes,Yes,4.2,69
+46,Javier,Martinez,San Marcos,TX,78666,29.848998763921074,-97.92838731514195,18,1,Elite,Club,71,163,18,Left,Weekends,No,Yes,4.7,60
+47,Javier,Brooks,Austin,TX,78704,30.281653623664933,-97.7787175709013,30,7,Intermediate,High School,68,174,23,Right,Weeknights,Yes,Yes,4.9,73
+48,Chris,Vasquez,Houston,TX,77007,29.85328872555724,-95.34530835395441,28,21,Beginner,High School,68,177,39,Right,Weekends,Yes,No,3.9,68
+49,Chris,Cole,Laredo,TX,78041,27.481265916488635,-99.44064576981287,38,4,Advanced,College,75,200,21,Left,Flexible,No,No,4.0,19
+50,Mateo,Morris,Houston,TX,77007,29.808168806462216,-95.34836095365317,29,13,Intermediate,High School,72,183,28,Left,Weeknights,No,No,4.7,31
+51,Alex,Collins,New Braunfels,TX,78130,29.690730594199856,-98.16168680821787,40,18,Advanced,College,72,176,33,Right,Evenings,Yes,Yes,4.4,35
+52,Mateo,Reyes,Dallas,TX,75204,32.7721449145293,-96.77994240125916,10,15,Intermediate,Club,75,196,33,Left,Evenings,No,Yes,4.0,62
+53,Jordan,Turner,Houston,TX,77007,29.760650094593895,-95.29632329614213,40,21,Elite,College,75,190,39,Left,Weekends,No,No,4.5,67
+54,Pablo,Castillo,Houston,TX,77007,29.791283367388253,-95.41185787782081,16,11,Advanced,High School,71,175,26,Right,Evenings,No,No,4.3,15
+55,Michael,Reyes,Houston,TX,77007,29.706455375096947,-95.34487637923785,39,6,Intermediate,College,71,178,21,Right,Weekends,Yes,Yes,3.7,22
+56,Owen,Patel,Houston,TX,77007,29.748826860733708,-95.33329997529539,35,25,Elite,Pro,75,161,40,Left,Flexible,No,Yes,4.9,1
+57,Tyler,Morris,San Antonio,TX,78258,29.447661881228676,-98.49764144563284,8,9,Beginner,High School,69,180,26,Right,Evenings,No,Yes,4.9,62
+58,Ryan,Garcia,San Marcos,TX,78666,29.840660314096578,-98.01574236123429,33,3,Elite,Semi-Pro,71,204,21,Left,Flexible,No,Yes,4.8,66
+59,Brandon,Castillo,Austin,TX,78704,30.27770468720651,-97.8052869389356,9,9,Elite,College,69,165,24,Right,Weeknights,No,No,4.1,30
+60,Diego,Garcia,Laredo,TX,78041,27.485807128189943,-99.47231374470273,9,13,Elite,Club,72,200,27,Right,Weekends,Yes,No,4.6,36
+61,Tyler,Hill,Austin,TX,78704,30.2699104359223,-97.80014851489153,15,20,Advanced,Pro,70,172,35,Left,Weekends,No,Yes,5.0,18
+62,Isaac,Ramirez,Laredo,TX,78041,27.584152562158764,-99.42730989739826,33,24,Elite,Pro,74,172,40,Right,Weeknights,No,No,4.7,64
+63,Andre,Morris,Houston,TX,77007,29.785751763360434,-95.34331070245439,7,4,Intermediate,Club,68,203,18,Right,Flexible,No,No,4.1,86
+64,Jordan,Turner,New Braunfels,TX,78130,29.728752384315303,-97.93136342546725,26,19,Elite,Pro,75,160,36,Left,Weeknights,Yes,No,4.9,60
+65,Marcus,Garcia,Dallas,TX,75204,32.82370008817466,-96.76443043743471,10,23,Advanced,College,74,207,40,Left,Weekends,No,Yes,4.5,70
+66,Marcus,Wright,Dallas,TX,75204,32.73735873927313,-96.808840930337,38,20,Elite,Pro,76,184,34,Left,Flexible,No,Yes,4.1,52
+67,Logan,Martinez,San Marcos,TX,78666,29.998732928333673,-98.03336325962958,6,8,Advanced,Club,72,183,26,Right,Evenings,No,Yes,3.7,89
+68,Caleb,Ramirez,Dallas,TX,75204,32.752403406710535,-96.74255247015162,23,5,Intermediate,High School,75,162,20,Left,Flexible,No,No,4.5,82
+69,Noah,Foster,San Marcos,TX,78666,29.847234814537,-97.90602011255326,9,14,Beginner,Club,74,167,32,Left,Flexible,No,No,4.4,76
+70,Mateo,Castillo,San Antonio,TX,78258,29.42627859199519,-98.5265800173803,35,11,Advanced,Minor League,75,210,27,Left,Weekends,No,No,3.8,19
+71,Marcus,Salazar,Round Rock,TX,78664,30.40674287066712,-97.66867728426152,35,9,Intermediate,Minor League,74,169,24,Left,Flexible,Yes,No,4.5,52
+72,Mateo,Martinez,San Antonio,TX,78258,29.384373963078364,-98.49973682207334,38,4,Advanced,Minor League,73,210,22,Left,Weeknights,Yes,No,4.1,12
+73,Ryan,Lopez,New Braunfels,TX,78130,29.728249363949022,-98.08071224029149,10,3,Beginner,College,73,194,20,Left,Flexible,No,No,5.0,88
+74,Chris,Martinez,San Antonio,TX,78258,29.400252734441953,-98.52666646162868,11,23,Intermediate,Club,72,169,37,Left,Evenings,No,Yes,3.9,11
+75,Caleb,Ortega,San Antonio,TX,78258,29.360955802283247,-98.44810690264725,38,14,Intermediate,College,73,178,28,Left,Evenings,Yes,Yes,4.6,55
+76,Caleb,Ortega,Austin,TX,78704,30.37310780985063,-97.69137673697244,34,20,Elite,Minor League,71,186,37,Left,Flexible,No,Yes,4.7,74
+77,Owen,Patel,Laredo,TX,78041,27.593345557459333,-99.51538347328095,32,9,Intermediate,Club,69,183,27,Left,Flexible,No,Yes,4.0,44
+78,Owen,Patel,Dallas,TX,75204,32.798190971407315,-96.75826829732853,23,19,Beginner,Club,74,191,33,Right,Flexible,No,Yes,3.9,45
+79,Luis,Lopez,San Antonio,TX,78258,29.261936632996544,-98.54521938206672,17,20,Intermediate,College,71,193,37,Left,Evenings,Yes,Yes,3.8,45
+80,Tyler,Patel,Houston,TX,77007,29.841620565196582,-95.44050706889803,25,18,Intermediate,Minor League,73,201,32,Left,Evenings,Yes,Yes,4.3,16
+81,Michael,Salazar,Round Rock,TX,78664,30.580063664453306,-97.74979310755897,12,16,Advanced,College,70,171,34,Left,Weeknights,Yes,Yes,3.8,61
+82,Isaac,Martinez,Dallas,TX,75204,32.726924567447604,-96.77389482628683,34,19,Intermediate,High School,74,155,35,Left,Weekends,No,No,4.8,33
+83,Victor,Diaz,Austin,TX,78704,30.2704901042495,-97.76226567984308,19,24,Beginner,Semi-Pro,68,194,39,Right,Flexible,No,No,4.5,71
+84,Jose,Ortega,Austin,TX,78704,30.346300840807267,-97.80489077494134,39,8,Elite,High School,72,186,22,Right,Flexible,No,No,4.4,14
+85,Alex,Turner,Dallas,TX,75204,32.768410745248225,-96.76758413967576,22,21,Intermediate,Semi-Pro,69,208,36,Right,Weekends,Yes,No,4.4,62
+86,Jordan,Hill,Laredo,TX,78041,27.544049593386752,-99.51113497599103,30,9,Elite,High School,73,189,25,Left,Evenings,Yes,No,4.9,82
+87,Luis,Foster,Austin,TX,78704,30.237531762152788,-97.70051989514894,18,24,Beginner,Pro,68,158,39,Right,Evenings,Yes,Yes,4.1,42
+88,Caleb,Castillo,Round Rock,TX,78664,30.55297999377166,-97.66263502395617,21,4,Beginner,High School,72,209,22,Right,Weeknights,Yes,Yes,4.6,18
+89,Andre,Hill,San Antonio,TX,78258,29.382550249453896,-98.52200905200985,13,14,Advanced,Minor League,73,156,29,Left,Weeknights,Yes,No,4.7,22
+90,Luis,Diaz,Laredo,TX,78041,27.528954920301793,-99.47413363083456,7,11,Advanced,Minor League,69,183,29,Left,Flexible,Yes,Yes,4.7,64
+91,Tyler,Nguyen,Laredo,TX,78041,27.557354869058504,-99.4901096326217,25,13,Intermediate,Pro,69,186,30,Right,Weeknights,Yes,No,4.7,56
+92,Alex,Turner,Round Rock,TX,78664,30.5492708174494,-97.63732451819996,11,12,Elite,Minor League,72,184,30,Right,Evenings,No,No,4.3,64
+93,Victor,Turner,San Marcos,TX,78666,29.948273940357716,-97.93894980791836,25,15,Beginner,Semi-Pro,74,181,31,Left,Weekends,Yes,No,4.9,12
+94,Caleb,Castillo,Austin,TX,78704,30.28320831762442,-97.74950715271838,8,6,Intermediate,High School,74,161,20,Left,Weeknights,No,No,4.9,47
+95,Owen,Hernandez,Dallas,TX,75204,32.73508896583833,-96.69238063621573,18,3,Elite,Minor League,72,177,19,Right,Flexible,Yes,Yes,4.4,13
+96,Chris,Castillo,Round Rock,TX,78664,30.565905543675,-97.63841686530185,40,19,Intermediate,High School,72,191,35,Right,Weekends,Yes,Yes,4.1,28
+97,Caleb,Morris,Houston,TX,77007,29.759387661357657,-95.4138627185743,30,24,Advanced,College,73,155,40,Right,Evenings,Yes,Yes,4.7,23
+98,Michael,Salazar,San Marcos,TX,78666,29.931755986670886,-97.9473528690751,10,13,Beginner,Semi-Pro,73,165,30,Right,Evenings,Yes,Yes,4.4,47
+99,Mateo,Turner,Austin,TX,78704,30.28764657271378,-97.7711862276402,22,9,Intermediate,Pro,74,186,26,Right,Weeknights,No,No,3.9,77
+100,Marcus,Ortega,Austin,TX,78704,30.279248328555436,-97.76834715876855,30,9,Advanced,Semi-Pro,76,197,27,Right,Weeknights,Yes,No,3.8,39
+101,Logan,Turner,San Marcos,TX,78666,29.859448084719084,-97.92839750313212,16,6,Beginner,College,73,162,22,Right,Flexible,Yes,No,4.8,0
+102,Victor,Morris,Austin,TX,78704,30.194595782925134,-97.81337318871883,32,16,Beginner,Semi-Pro,68,184,30,Left,Flexible,No,Yes,5.0,9
+103,Jordan,Nguyen,Dallas,TX,75204,32.740077788937384,-96.80767235758559,32,2,Advanced,Club,75,208,18,Right,Evenings,No,No,4.9,88
+104,Brandon,Nguyen,Austin,TX,78704,30.3098829811601,-97.75099692649816,37,14,Advanced,Pro,73,169,30,Right,Evenings,No,No,4.4,42
+105,Alex,Foster,New Braunfels,TX,78130,29.70207434320038,-98.138432931946,9,11,Beginner,Club,72,167,25,Right,Flexible,No,No,4.3,22
+106,Mateo,Lopez,Round Rock,TX,78664,30.524135928016904,-97.71936154717761,24,22,Beginner,Club,75,159,38,Left,Weeknights,No,Yes,3.9,60
+107,Tyler,Lopez,Houston,TX,77007,29.75456199257716,-95.34891441389506,10,15,Advanced,High School,68,178,32,Left,Flexible,Yes,No,4.5,36
+108,Mateo,Martinez,San Marcos,TX,78666,29.89420462409052,-97.9393703799609,26,10,Intermediate,Semi-Pro,76,164,28,Right,Evenings,Yes,Yes,4.8,7
+109,Michael,Brooks,Laredo,TX,78041,27.53122550871295,-99.45510008543773,31,14,Beginner,Minor League,70,178,32,Left,Weeknights,No,Yes,4.4,47
+110,Pablo,Vasquez,Round Rock,TX,78664,30.615659122875577,-97.7163673781444,14,3,Advanced,Pro,74,173,21,Left,Weeknights,Yes,No,4.6,32
+111,Ryan,Lopez,Houston,TX,77007,29.869490146660887,-95.40941491426776,26,21,Advanced,Club,69,174,38,Right,Weeknights,No,No,4.9,71
+112,Ethan,Ortega,San Antonio,TX,78258,29.31780521378451,-98.52028775108404,13,13,Intermediate,Club,71,176,29,Right,Weeknights,No,Yes,3.9,62
+113,Caleb,Cole,San Antonio,TX,78258,29.441087798788857,-98.4001914580392,16,23,Advanced,Minor League,70,193,39,Right,Flexible,Yes,No,3.8,48
+114,Luis,Castillo,Round Rock,TX,78664,30.46307926643258,-97.65340404142468,20,24,Intermediate,Semi-Pro,72,203,39,Left,Flexible,Yes,No,4.8,57
+115,Brandon,Wright,Laredo,TX,78041,27.46398833964897,-99.38842706170729,13,16,Elite,Semi-Pro,76,188,32,Left,Weeknights,No,No,4.8,53
+116,Andre,Garcia,Austin,TX,78704,30.325972006036064,-97.76645878260523,37,22,Elite,High School,72,160,40,Right,Flexible,Yes,Yes,4.8,20
+117,Jordan,Ortega,Laredo,TX,78041,27.444343273545456,-99.41230638129173,29,15,Elite,Semi-Pro,68,180,29,Right,Weekends,Yes,Yes,3.9,64
+118,Logan,Foster,Round Rock,TX,78664,30.50227300773737,-97.61610918440132,35,5,Elite,Club,70,157,21,Left,Weeknights,Yes,Yes,4.8,36
+119,Michael,Ortega,Houston,TX,77007,29.760262184985912,-95.36665097031177,24,9,Intermediate,Minor League,76,182,24,Right,Weeknights,Yes,No,4.1,14
+120,Noah,Morris,Laredo,TX,78041,27.507496726426037,-99.44885750338263,20,6,Advanced,Semi-Pro,76,156,20,Right,Weekends,No,Yes,4.9,80
+121,Tyler,Hernandez,Round Rock,TX,78664,30.514014781585594,-97.65227805829706,28,7,Intermediate,Semi-Pro,70,197,25,Right,Weeknights,No,No,3.9,85
+122,Jordan,Nguyen,San Antonio,TX,78258,29.347294291463218,-98.43011615890508,27,21,Intermediate,College,72,202,38,Right,Weeknights,No,Yes,4.6,2
+123,Mateo,Ramirez,San Antonio,TX,78258,29.501557598776127,-98.48821626828536,16,11,Beginner,College,70,208,29,Right,Weeknights,No,Yes,4.6,87
+124,Noah,Brooks,Houston,TX,77007,29.863037396244103,-95.28123295787783,39,10,Intermediate,Club,68,175,24,Left,Weekends,Yes,Yes,4.8,39
+125,Jordan,Turner,Houston,TX,77007,29.79226879747926,-95.30056842212338,30,15,Elite,Pro,73,172,29,Left,Flexible,No,Yes,4.2,15
+126,Pablo,Turner,Laredo,TX,78041,27.58292122434248,-99.56793697432116,10,23,Advanced,College,76,172,40,Left,Evenings,No,No,4.0,10
+127,Alex,Turner,Austin,TX,78704,30.25352965827777,-97.70712288721019,15,4,Intermediate,Pro,72,174,20,Left,Weekends,No,Yes,4.3,57
+128,Sean,Brooks,Round Rock,TX,78664,30.589430777278565,-97.74700507291074,28,20,Intermediate,College,68,159,37,Right,Weeknights,Yes,No,4.7,85
+129,Owen,Hill,San Antonio,TX,78258,29.33883087803224,-98.49677738494483,14,8,Elite,Club,73,178,22,Left,Weekends,No,No,4.9,49
+130,Sean,Collins,Austin,TX,78704,30.163627894998005,-97.74745600197564,20,21,Intermediate,Minor League,73,180,36,Right,Weeknights,Yes,No,5.0,40
+131,Ethan,Diaz,Dallas,TX,75204,32.794329912304846,-96.84399398931636,23,21,Advanced,College,72,200,35,Left,Evenings,Yes,Yes,4.0,57
+132,Victor,Vasquez,Austin,TX,78704,30.26386604513634,-97.69524288397493,27,17,Intermediate,Pro,75,160,32,Right,Weekends,No,Yes,4.1,87
+133,Luis,Ramirez,New Braunfels,TX,78130,29.676487119081376,-98.1636436416131,6,11,Advanced,Club,69,167,29,Left,Weekends,No,Yes,3.9,17
+134,Chris,Morris,Austin,TX,78704,30.261648482002272,-97.79476211612096,9,4,Intermediate,Semi-Pro,75,188,20,Right,Weekends,Yes,No,3.8,52
+135,Sean,Morris,Laredo,TX,78041,27.62823625664582,-99.47823682240141,16,21,Intermediate,College,70,208,39,Right,Flexible,Yes,Yes,4.2,70
+136,Jordan,Hernandez,New Braunfels,TX,78130,29.66801372460037,-98.11330100446328,23,12,Beginner,Club,73,200,27,Right,Weekends,Yes,No,4.7,28
+137,Sean,Cole,New Braunfels,TX,78130,29.697383597515458,-98.13504847997666,14,22,Elite,Minor League,76,160,38,Right,Weekends,Yes,Yes,4.9,64
+138,Chris,Diaz,Austin,TX,78704,30.240474942619475,-97.77179091203223,6,1,Advanced,College,71,204,19,Left,Weekends,No,No,4.7,73
+139,Marcus,Cole,San Marcos,TX,78666,29.80724044689007,-97.87165628662777,33,22,Intermediate,College,75,159,39,Left,Flexible,No,Yes,4.3,88
+140,Ryan,Foster,Round Rock,TX,78664,30.536827848152786,-97.66243749227282,28,22,Intermediate,College,73,201,37,Right,Weekends,Yes,No,4.7,44
+141,Michael,Brooks,Austin,TX,78704,30.26060412042596,-97.79077702203001,31,9,Intermediate,Club,70,161,26,Right,Evenings,No,No,4.4,6
+142,Logan,Reyes,San Marcos,TX,78666,29.845182462735785,-98.01111268547989,10,6,Intermediate,Minor League,75,186,23,Left,Flexible,Yes,Yes,4.0,39
+143,Javier,Ramirez,Round Rock,TX,78664,30.475671355787874,-97.73207740018071,23,5,Beginner,College,75,193,19,Right,Weeknights,No,Yes,4.1,83
+144,Owen,Castillo,Houston,TX,77007,29.84435708175363,-95.32491801215252,17,12,Beginner,College,68,180,29,Left,Weekends,Yes,No,4.9,6
+145,Ryan,Kim,Laredo,TX,78041,27.533868415382383,-99.52306421006642,26,19,Advanced,Minor League,69,163,35,Left,Evenings,Yes,No,4.3,12
+146,Noah,Garcia,San Antonio,TX,78258,29.372137692283676,-98.50351693390418,14,5,Advanced,Club,73,206,19,Right,Weekends,No,Yes,4.7,60
+147,Isaac,Ramirez,Dallas,TX,75204,32.822308877376585,-96.70152916797649,24,21,Intermediate,Minor League,73,187,37,Left,Weeknights,No,No,4.2,65
+148,Andre,Lopez,Austin,TX,78704,30.197071621309043,-97.71485153816546,19,13,Intermediate,College,68,193,31,Right,Flexible,Yes,No,5.0,60
+149,Mateo,Salazar,New Braunfels,TX,78130,29.67046787154391,-98.14835626918823,31,24,Beginner,High School,69,167,39,Right,Flexible,Yes,No,3.9,2
+150,Javier,Ramirez,Laredo,TX,78041,27.532426081397244,-99.52154750582055,38,4,Intermediate,Minor League,71,190,19,Left,Weekends,Yes,No,4.1,41
+151,Ethan,Ortega,Round Rock,TX,78664,30.49605259765668,-97.72337818310207,22,19,Intermediate,Pro,72,194,35,Left,Evenings,No,No,5.0,61
+152,Pablo,Collins,San Marcos,TX,78666,29.85416143347158,-97.90223043870871,23,23,Elite,College,75,177,40,Right,Flexible,No,No,4.8,71
+153,Sean,Collins,New Braunfels,TX,78130,29.70796661527146,-98.0864306438314,35,13,Intermediate,College,69,177,27,Right,Evenings,No,No,4.6,56
+154,Javier,Hernandez,New Braunfels,TX,78130,29.66986881205271,-98.09547006657034,19,3,Advanced,Pro,71,170,21,Right,Weeknights,Yes,No,4.1,6
+155,Brandon,Turner,Round Rock,TX,78664,30.426622878105842,-97.67559575266692,35,23,Intermediate,High School,70,155,40,Left,Evenings,No,No,4.3,70
+156,Brandon,Turner,Houston,TX,77007,29.79192962293887,-95.45207600311345,16,24,Beginner,High School,71,189,38,Right,Flexible,No,Yes,4.5,4
+157,Mateo,Lopez,Houston,TX,77007,29.727408194609893,-95.36663006643418,39,5,Intermediate,College,69,176,19,Left,Evenings,No,No,4.3,36
+158,Diego,Cole,San Marcos,TX,78666,29.933314640460722,-97.96884459347615,5,5,Intermediate,Club,75,196,21,Left,Weekends,Yes,Yes,3.9,32
+159,Jose,Cole,Dallas,TX,75204,32.80249020889577,-96.7249215689671,13,13,Intermediate,College,69,180,31,Left,Weekends,Yes,Yes,4.6,85
+160,Owen,Morris,Houston,TX,77007,29.78885360635903,-95.37915226930215,5,15,Intermediate,Semi-Pro,72,176,30,Left,Weekends,Yes,Yes,4.2,38
+161,Diego,Patel,Austin,TX,78704,30.285557293668564,-97.77319925933578,12,16,Advanced,Club,74,198,32,Left,Weekends,Yes,Yes,5.0,64
+162,Isaac,Ramirez,New Braunfels,TX,78130,29.707329489373645,-98.1317838617696,39,18,Elite,Semi-Pro,73,181,33,Right,Evenings,Yes,No,3.9,89
+163,Noah,Wright,Round Rock,TX,78664,30.52488013310376,-97.69859384830612,39,2,Advanced,High School,68,208,20,Right,Evenings,No,No,4.8,70
+164,Mateo,Hill,Austin,TX,78704,30.286722607118914,-97.764049224041,34,24,Intermediate,Pro,75,160,39,Right,Flexible,No,Yes,3.9,65
+165,Daniel,Wright,Laredo,TX,78041,27.573556235171587,-99.4963011766084,9,23,Advanced,Pro,68,180,39,Right,Flexible,No,Yes,4.4,32
+166,Caleb,Lopez,San Antonio,TX,78258,29.322093773241107,-98.54440431554588,31,3,Intermediate,High School,72,181,20,Left,Flexible,No,No,4.8,23
+167,Isaac,Brooks,Dallas,TX,75204,32.77692091895948,-96.71317813438623,38,2,Intermediate,Club,73,162,20,Right,Evenings,Yes,Yes,4.1,22
+168,Luis,Garcia,Houston,TX,77007,29.801470279059178,-95.4795567654504,27,14,Intermediate,Semi-Pro,76,179,32,Right,Weekends,Yes,Yes,4.9,29
+169,Tyler,Martinez,San Antonio,TX,78258,29.350070687711007,-98.43681229783965,7,22,Elite,Minor League,68,170,39,Left,Weeknights,Yes,Yes,4.5,26
+170,Caleb,Hernandez,Dallas,TX,75204,32.80763909330532,-96.68346535710978,23,17,Beginner,Minor League,71,203,32,Right,Weekends,No,Yes,4.7,7
+171,Marcus,Castillo,Houston,TX,77007,29.73703195502299,-95.41149221847324,16,4,Elite,Club,74,174,22,Left,Flexible,Yes,No,4.7,35
+172,Michael,Brooks,Dallas,TX,75204,32.77957831186097,-96.82088287233826,16,18,Intermediate,Pro,74,181,34,Left,Evenings,Yes,No,4.7,19
+173,Noah,Foster,New Braunfels,TX,78130,29.754876997212893,-98.14950081994273,29,18,Advanced,Minor League,74,181,32,Right,Weekends,Yes,No,4.8,71
+174,Marcus,Collins,Austin,TX,78704,30.25350625323533,-97.7919381857891,29,16,Beginner,High School,76,201,32,Right,Weeknights,Yes,Yes,4.8,24
+175,Pablo,Martinez,Laredo,TX,78041,27.56784943083227,-99.52610826620888,35,8,Advanced,College,68,168,24,Right,Evenings,No,Yes,3.9,24
+176,Michael,Collins,Round Rock,TX,78664,30.528671745161184,-97.5841602093721,28,10,Advanced,Semi-Pro,76,196,27,Left,Flexible,Yes,No,4.5,45
+177,Luis,Foster,Round Rock,TX,78664,30.419063987554786,-97.60319778442553,6,8,Intermediate,College,74,157,24,Left,Flexible,No,Yes,4.1,72
+178,Sean,Vasquez,San Marcos,TX,78666,29.89699843131599,-97.99627445236491,26,13,Intermediate,Semi-Pro,71,186,28,Left,Flexible,No,No,4.9,70
+179,Isaac,Lopez,New Braunfels,TX,78130,29.708469739730244,-98.08771166880506,8,14,Intermediate,Club,76,186,29,Right,Weeknights,Yes,Yes,4.5,23
+180,Noah,Garcia,Dallas,TX,75204,32.73647627722774,-96.7734265821432,28,7,Advanced,High School,70,155,22,Right,Flexible,No,Yes,4.9,27
+181,Pablo,Collins,San Antonio,TX,78258,29.50365933133197,-98.51956078382156,39,17,Advanced,Semi-Pro,68,156,35,Left,Weeknights,No,Yes,4.5,67
+182,Noah,Collins,Austin,TX,78704,30.21751975898707,-97.74928934600497,27,3,Elite,Club,71,167,21,Left,Flexible,Yes,No,4.9,79
+183,Tyler,Lopez,Dallas,TX,75204,32.77878624561444,-96.74229042407644,7,14,Elite,Club,71,174,32,Right,Flexible,No,No,4.8,87
+184,Chris,Lopez,Laredo,TX,78041,27.522099605071052,-99.50134405349738,26,5,Advanced,Pro,70,160,19,Right,Weeknights,Yes,Yes,4.2,63
+185,Javier,Hill,Laredo,TX,78041,27.479394781236994,-99.56274283359329,16,12,Advanced,High School,72,189,26,Left,Weeknights,Yes,Yes,3.7,72
+186,Javier,Castillo,Dallas,TX,75204,32.71150195501295,-96.86175393860317,26,4,Intermediate,Club,71,191,20,Left,Evenings,Yes,No,4.9,49
+187,Alex,Diaz,San Antonio,TX,78258,29.41102043243182,-98.5691571476559,30,4,Advanced,Club,69,176,21,Left,Weeknights,No,No,4.3,77
+188,Javier,Morris,Laredo,TX,78041,27.395155667852922,-99.4827147433259,29,9,Beginner,Minor League,74,182,25,Right,Weekends,Yes,Yes,3.9,23
+189,Victor,Kim,Austin,TX,78704,30.359447804747266,-97.68667174852261,11,11,Elite,Semi-Pro,70,202,26,Right,Weeknights,No,No,4.2,49
+190,Mateo,Castillo,Round Rock,TX,78664,30.494555565472258,-97.73332629543708,40,12,Beginner,Club,69,166,26,Left,Weeknights,Yes,Yes,4.6,55
+191,Daniel,Patel,Round Rock,TX,78664,30.636667990162493,-97.67503907829928,31,21,Beginner,Minor League,73,210,35,Left,Weeknights,Yes,Yes,5.0,49
+192,Caleb,Nguyen,Dallas,TX,75204,32.7859042380384,-96.8042180205962,15,8,Beginner,College,72,172,23,Left,Weekends,No,No,4.7,63
+193,Logan,Diaz,Laredo,TX,78041,27.528362336489202,-99.5071712385567,17,4,Intermediate,College,71,201,20,Left,Weeknights,Yes,No,3.9,80
+194,Mateo,Salazar,San Antonio,TX,78258,29.411251139128957,-98.41880035057086,32,14,Advanced,Minor League,74,206,30,Right,Weekends,No,Yes,3.8,42
+195,Sean,Ramirez,Laredo,TX,78041,27.592304259624882,-99.58366951162041,20,13,Intermediate,Semi-Pro,73,173,28,Left,Flexible,No,No,4.3,88
+196,Isaac,Reyes,Round Rock,TX,78664,30.437624415264107,-97.71689083437954,34,3,Intermediate,Club,76,166,21,Right,Flexible,No,Yes,3.9,87
+197,Javier,Foster,Dallas,TX,75204,32.822783919657375,-96.7334222452503,32,22,Advanced,Club,72,170,39,Left,Weeknights,No,No,4.2,32
+198,Jordan,Castillo,Dallas,TX,75204,32.81208360320217,-96.85345258856086,10,17,Beginner,Pro,74,189,35,Right,Evenings,No,Yes,4.0,4
+199,Jose,Collins,San Antonio,TX,78258,29.397773986686012,-98.4695312719386,19,19,Beginner,College,74,161,36,Right,Flexible,No,No,3.8,1
+200,Daniel,Ramirez,Laredo,TX,78041,27.517983730092094,-99.49874104037748,11,21,Advanced,Pro,76,164,39,Left,Flexible,Yes,Yes,4.0,44
